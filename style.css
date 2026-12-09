@@ -46,6 +46,32 @@ footer {
   font-size: 0.95rem;
 }
 footer a { color: var(--muted); margin-right: 16px; }
+.finds { list-style: none; padding: 0; margin: 0 0 28px; }
+.finds li { margin: 0 0 12px; }
+.find {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 12px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.find:hover { border-color: var(--orange); }
+.find.with-image { grid-template-columns: 96px 1fr auto; }
+.find-image {
+  grid-row: 1 / span 2; width: 96px; height: 96px;
+  border-radius: 8px; object-fit: cover;
+}
+.find-hook { font-weight: 700; }
+.find-meta { color: var(--muted); font-size: 0.95rem; }
+.find-go {
+  grid-column: -2; grid-row: 1 / span 2; align-self: center;
+  background: var(--teal); color: var(--cream);
+  border-radius: 999px; padding: 6px 14px; font-weight: 700; white-space: nowrap;
+}
 .hero { text-align: center; padding-top: 24px; }
 .hero img { width: 120px; height: 120px; border-radius: 50%; }
 .hero p { font-size: 1.15rem; color: var(--muted); }
